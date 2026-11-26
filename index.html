@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boltr — small software, built to fix real problems</title>
+<meta name="description" content="Boltr is a one-person software workshop and the parent company of Second Shift Software, makers of DropTrace and FolderTrace for Windows.">
+<meta property="og:title" content="Boltr">
+<meta property="og:description" content="Small software, built to fix real problems.">
+<meta property="og:url" content="https://boltr.dev/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://boltr.dev/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Cpolygon points='17,2 30,9.5 30,24.5 17,32 4,24.5 4,9.5' fill='%23FF6A13' stroke='%231B1B1A' stroke-width='2.5'/%3E%3Ccircle cx='17' cy='17' r='5.5' fill='none' stroke='%231B1B1A' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;--accent:#FF6A13;background:#D6D3CC}
+a{color:#1B1B1A}a:hover{color:#000}
+.grid-bg{background-image:linear-gradient(rgba(27,27,26,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(27,27,26,.07) 1px,transparent 1px);background-size:32px 32px}
+@keyframes lockin{0%{transform:translateX(-40px);opacity:0}80%{transform:translateX(4px);opacity:1}100%{transform:translateX(0)}}
+@keyframes turn{0%{transform:rotate(-90deg)}100%{transform:rotate(0)}}
+.part{animation:lockin .6s cubic-bezier(.2,.8,.2,1) both}
+.part:nth-child(2){animation-delay:.12s}.part:nth-child(3){animation-delay:.24s}.part:nth-child(4){animation-delay:.36s}
+@media (max-width:640px){.hl{width:min-content}}
+.bolt-spin{animation:turn .8s cubic-bezier(.2,.8,.2,1) both;transform-origin:50% 50%}
+@media (prefers-reduced-motion:reduce){.part,.bolt-spin{animation:none}}
+html{scroll-behavior:smooth}
+</style>
+</head>
+<body>
+<div class="grid-bg" style="min-height: 100vh; font-family: 'Barlow', system-ui, sans-serif; color: #1B1B1A; background-color: #D6D3CC">
+
+<header style="border-bottom: 2px solid #1B1B1A; background: #D6D3CC">
+<div style="max-width: 1160px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none">
+<svg class="bolt-spin" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><polygon points="17,2 30,9.5 30,24.5 17,32 4,24.5 4,9.5" fill="var(--accent)" stroke="#1B1B1A" stroke-width="2.5"></polygon><circle cx="17" cy="17" r="5.5" fill="none" stroke="#1B1B1A" stroke-width="2.5"></circle></svg>
+<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 30px; letter-spacing: 0.04em">BOLTR</span>
+</a>
+<nav aria-label="Main" style="display: flex; gap: 28px; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.08em">
+<a href="#parts" style="text-decoration: none">PROJECTS</a>
+<a href="#shop" style="text-decoration: none">HOW I BUILD</a>
+<a href="#contact" style="text-decoration: none">CONTACT</a>
+</nav>
+</div>
+</header>
+
+<section id="top" style="max-width: 1160px; margin: 0 auto; padding: 88px 24px 72px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end">
+<div style="flex: 999 1 560px; min-width: 0">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; color: #4A4A47; margin-bottom: 20px">DWG NO. 001 · REV A · BOLTR.DEV</div>
+<h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(56px, 9vw, 112px); line-height: 0.95; text-transform: uppercase">Small software,<br>built to fix<br><span class="hl" style="display: inline-block; margin-top: 10px; margin-left: -14px; padding: 2px 14px 8px; line-height: 0.92; background: var(--accent)">real problems.</span></h1>
+<p style="margin: 28px 0 0; max-width: 560px; font-size: 20px; line-height: 1.5; color: #2E2E2C">Boltr is a one-person workshop. It's where Second Shift Software and whatever comes next get designed, built and shipped.</p>
+<div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#parts" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #1B1B1A; color: #F2F0EB; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.06em; text-transform: uppercase">See the projects</a>
+<a href="#contact" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border: 2px solid #1B1B1A; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.06em; text-transform: uppercase">Get in touch</a>
+</div>
+</div>
+<div style="flex: 1 1 260px; border: 2px solid #1B1B1A; background: #E8E5DE; font-family: 'JetBrains Mono', monospace; font-size: 13px">
+<div style="padding: 10px 14px; border-bottom: 2px solid #1B1B1A; font-weight: 700; letter-spacing: 0.1em; background: #1B1B1A; color: #F2F0EB">SPEC</div>
+<div style="padding: 12px 14px; border-bottom: 1px dashed #1B1B1A; display: flex; justify-content: space-between; gap: 12px"><span style="color: #4A4A47">TYPE</span><span style="font-weight: 700">PARENT CO.</span></div>
+<div style="padding: 12px 14px; border-bottom: 1px dashed #1B1B1A; display: flex; justify-content: space-between; gap: 12px"><span style="color: #4A4A47">BRANDS</span><span style="font-weight: 700">1</span></div>
+<div style="padding: 12px 14px; border-bottom: 1px dashed #1B1B1A; display: flex; justify-content: space-between; gap: 12px"><span style="color: #4A4A47">APPS SHIPPED</span><span style="font-weight: 700">3</span></div>
+<div style="padding: 12px 14px; display: flex; justify-content: space-between; gap: 12px"><span style="color: #4A4A47">PLATFORM</span><span style="font-weight: 700">WINDOWS</span></div>
+</div>
+</section>
+
+<section id="parts" style="border-top: 2px solid #1B1B1A; border-bottom: 2px solid #1B1B1A; background: #E8E5DE">
+<div style="max-width: 1160px; margin: 0 auto; padding: 64px 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: baseline; justify-content: space-between; margin-bottom: 32px">
+<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 48px; text-transform: uppercase">Assembly: Second Shift Software</h2>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #4A4A47">PARTS LIST · 4 ITEMS</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0; border: 2px solid #1B1B1A">
+<a class="part" href="https://apps.microsoft.com/detail/9P0S0B1RCX70" style="display: flex; flex-direction: column; gap: 12px; padding: 24px; border-right: 2px solid #1B1B1A; background: #F2F0EB; text-decoration: none; min-height: 240px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; color: #4A4A47">PART 01</span>
+<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 34px; text-transform: uppercase; line-height: 1">DropTrace</span>
+<span style="font-size: 16px; line-height: 1.45; color: #2E2E2C; flex: 1">Logs every internet outage with the time, length and likely cause, then builds a report for your provider.</span>
+<span style="align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700; padding: 5px 10px; background: var(--accent); border: 2px solid #1B1B1A">FREE · SHIPPED</span>
+</a>
+<a class="part" href="https://apps.microsoft.com/detail/9PDG877VL6GP" style="display: flex; flex-direction: column; gap: 12px; padding: 24px; border-right: 2px solid #1B1B1A; background: #F2F0EB; text-decoration: none; min-height: 240px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; color: #4A4A47">PART 02</span>
+<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 34px; text-transform: uppercase; line-height: 1">DropTrace Pro</span>
+<span style="font-size: 16px; line-height: 1.45; color: #2E2E2C; flex: 1">Adds packet loss and jitter tracking, Pattern Finder and the Provider Claim Kit.</span>
+<span style="align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700; padding: 5px 10px; background: var(--accent); border: 2px solid #1B1B1A">ONE-TIME · SHIPPED</span>
+</a>
+<a class="part" href="https://apps.microsoft.com/detail/9NG4J9PKM2WC" style="display: flex; flex-direction: column; gap: 12px; padding: 24px; border-right: 2px solid #1B1B1A; background: #F2F0EB; text-decoration: none; min-height: 240px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; color: #4A4A47">PART 03</span>
+<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 34px; text-transform: uppercase; line-height: 1">FolderTrace</span>
+<span style="font-size: 16px; line-height: 1.45; color: #2E2E2C; flex: 1">Tells you which program each AppData folder belongs to, and clears out the leftovers you pick.</span>
+<span style="align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700; padding: 5px 10px; background: var(--accent); border: 2px solid #1B1B1A">FREE · SHIPPED</span>
+</a>
+<div class="part" style="display: flex; flex-direction: column; gap: 12px; padding: 24px; background: repeating-linear-gradient(135deg, #E8E5DE 0 14px, #DEDBD3 14px 28px); min-height: 240px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; color: #4A4A47">PART 04</span>
+<span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 34px; text-transform: uppercase; line-height: 1">HitchTrace</span>
+<span style="font-size: 16px; line-height: 1.45; color: #2E2E2C; flex: 1">Finds the likely cause of game stutter when your FPS looks fine.</span>
+<span style="align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700; padding: 5px 10px; border: 2px dashed #1B1B1A">ON THE BENCH</span>
+</div>
+</div>
+<a href="https://secondshift.software" style="display: inline-block; margin-top: 24px; font-family: 'JetBrains Mono', monospace; font-size: 14px; font-weight: 700; letter-spacing: 0.06em">VISIT SECONDSHIFT.SOFTWARE →</a>
+</div>
+</section>
+
+<section id="shop" style="max-width: 1160px; margin: 0 auto; padding: 72px 24px">
+<h2 style="margin: 0 0 32px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 48px; text-transform: uppercase">Shop rules</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div style="border-top: 6px solid #1B1B1A; padding-top: 16px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; color: #4A4A47">RULE 01</div><h3 style="margin: 8px 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 26px; text-transform: uppercase">Native and light</h3><p style="margin: 0; font-size: 16px; line-height: 1.5">Real Windows apps. No browser engine hiding inside eating your memory.</p></div>
+<div style="border-top: 6px solid #1B1B1A; padding-top: 16px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; color: #4A4A47">RULE 02</div><h3 style="margin: 8px 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 26px; text-transform: uppercase">No accounts</h3><p style="margin: 0; font-size: 16px; line-height: 1.5">No sign-ups and no subscriptions. Install it and it works.</p></div>
+<div style="border-top: 6px solid #1B1B1A; padding-top: 16px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; color: #4A4A47">RULE 03</div><h3 style="margin: 8px 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 26px; text-transform: uppercase">Honest claims</h3><p style="margin: 0; font-size: 16px; line-height: 1.5">If an app can only show the likely cause, it says likely. No overselling.</p></div>
+</div>
+</section>
+
+<footer id="contact" style="background: #1B1B1A; color: #F2F0EB">
+<div style="max-width: 1160px; margin: 0 auto; padding: 48px 24px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<div>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 36px; text-transform: uppercase">Got a problem worth fixing?</div>
+<a href="mailto:chandler@boltr.dev" style="display: inline-block; margin-top: 6px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #F2F0EB">chandler@boltr.dev</a>
+</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #BDBAB2">© 2026 BOLTR</div>
+</div>
+</footer>
+</div>
+</body>
+</html>
